@@ -15,30 +15,6 @@ h1 {
     text-shadow: 2px 2px seagreen;
 }
 
-.head {
-    font-weight: bold;
-    margin-left: 5px;
-    margin-top: 0px;
-    margin-right: 5px;
-    margin-bottom: 0px;
-    text-shadow: 2px 2px seagreen;
-    font-size: 12pt;
-    text-align: right;
-}
-
-.header {
-    color: white;
-    background-color: mediumseagreen;
-    padding: 10px;
-    margin-left: 25px;
-    margin-top: 25px;
-    margin-right: 25px;
-    border-style: double;
-    border-width: 8px;
-    border-color: seagreen;
-    filter: drop-shadow(8px 8px darkseagreen);
-}
-
 h2 {
     color: black;
     font-weight: bold;
@@ -96,16 +72,16 @@ a.nav:active {
 }
 
 a:link {
-    color: seagreen;
+    color: #22673f;
 }
 a:visited {
-    color: seagreen;
+    color: #22673f;
 }
 a:hover {
-    color: darkseagreen;
+    color: seagreen;
 }
 a:active {
-    color: mediumseagreen;
+    color: darkseagreen;
 }
 
 img {
